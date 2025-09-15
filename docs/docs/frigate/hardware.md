@@ -96,10 +96,11 @@ Frigate supports both the Hailo-8 and Hailo-8L AI Acceleration Modules on compat
 
 In real-world deployments, even with multiple cameras running concurrently, Frigate has demonstrated consistent performance. Testing on x86 platforms—with dual PCIe lanes—yields further improvements in FPS, throughput, and latency compared to the Raspberry Pi setup.
 
-| Name             | Hailo‑8 Inference Time | Hailo‑8L Inference Time |
+| Model Name       | Hailo‑8 Inference Time | Hailo‑8L Inference Time |
 | ---------------- | ---------------------- | ----------------------- |
 | ssd mobilenet v1 | ~ 6 ms                 | ~ 10 ms                 |
 | yolov9-tiny      |                        | 320: 18ms               |
+| yolov9-small     | 320: 13 ms             | 320: 18ms               |
 | yolov6n          | ~ 7 ms                 | ~ 11 ms                 |
 
 ### Google Coral TPU
